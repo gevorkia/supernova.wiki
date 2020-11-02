@@ -1,0 +1,5 @@
+1. Obtain and organize data (stored in HDF5 files, 1MB each.  Read HDF5 files with appropriate JSON converter or use existing python wrapper (h5py) to extract data. May need to manually extract and explicitly store data in arrays in project folder if I still can’t find suitable JSON converter. Gitignore for pushing in that case. Going to also look into TensorFlow.js which can run Keras models (HDF5 format).  (1.5 days)
+2. Use 3D library to render dummy data and temperature to get a sense of how it works. Apply to 1 ms of star data. Figure out appropriate timestep to render timelapse with decent number of data points. (1.5 days)
+3. Render entropy data (similar code, ref to entropy key). (0.5 days) 
+4. Rotate and zoom in/out capabilities, finishing touches (1.5 days)
+5. Bonus: Add audio (1 day) 
