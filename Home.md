@@ -5,5 +5,5 @@ Welcome to the Supernova wiki!
  
 + [Project Summary & Functionality](add link)
 + [MVP List](add link)
-+ [Wireframe](https://github.com/gevorkia/supernova/wiki/Wireframe)
++ [Wireframe](https://wireframe.cc/e7QMNu)
 + [Technologies and Technical Challenges](add link)
